@@ -1,0 +1,3 @@
+C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build/CMakeFiles/myapp.dir
+C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build/CMakeFiles/edit_cache.dir
+C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build/CMakeFiles/rebuild_cache.dir

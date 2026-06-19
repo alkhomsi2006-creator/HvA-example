@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\ControllerListener.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\ControllerListener.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/ControllerListener.cpp",
+  "output": "CMakeFiles/myapp.dir/ControllerListener.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\ADCEvent.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\ADCEvent.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/ADCEvent.cpp",
+  "output": "CMakeFiles/myapp.dir/ADCEvent.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\AccelerometerEvent.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\AccelerometerEvent.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/AccelerometerEvent.cpp",
+  "output": "CMakeFiles/myapp.dir/AccelerometerEvent.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\ButtonPressEvent.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\ButtonPressEvent.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/ButtonPressEvent.cpp",
+  "output": "CMakeFiles/myapp.dir/ButtonPressEvent.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\ButtonReleaseEvent.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\ButtonReleaseEvent.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/ButtonReleaseEvent.cpp",
+  "output": "CMakeFiles/myapp.dir/ButtonReleaseEvent.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\Controller.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\Controller.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/Controller.cpp",
+  "output": "CMakeFiles/myapp.dir/Controller.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\myapp.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\myapp.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/myapp.cpp",
+  "output": "CMakeFiles/myapp.dir/myapp.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/myapp.dir/includes_CXX.rsp -g -std=gnu++11 -Wall -o CMakeFiles\\myapp.dir\\Snake.cpp.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\Snake.cpp\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/Snake.cpp",
+  "output": "CMakeFiles/myapp.dir/Snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/myapp.dir/includes_C.rsp -g -Wall -o CMakeFiles\\myapp.dir\\message.c.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\message.c\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/message.c",
+  "output": "CMakeFiles/myapp.dir/message.c.obj"
+},
+{
+  "directory": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/myapp.dir/includes_C.rsp -g -Wall -o CMakeFiles\\myapp.dir\\rs232.c.obj -c \"C:\\Users\\malkh\\Downloads\\Wx widgets\\HvA_systeem_architectuur\\wxWidgets\\HvA-example\\Opdracht 04 - Snake voorbeeld\\rs232.c\"",
+  "file": "C:/Users/malkh/Downloads/Wx widgets/HvA_systeem_architectuur/wxWidgets/HvA-example/Opdracht 04 - Snake voorbeeld/rs232.c",
+  "output": "CMakeFiles/myapp.dir/rs232.c.obj"
+}
+]
